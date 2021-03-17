@@ -4,4 +4,4 @@ Postoji sansa dodati neki API za recepte i vjezbe, ako bude vremena i volje.
 
 Dodati planer za pijenje vode, da salje notifikacije dnevno?
 
-externi uredjaji: kamera, mikrofon
+externi uredjaji: kamera, mikrofon, otkucaji
