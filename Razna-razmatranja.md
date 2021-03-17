@@ -1,6 +1,7 @@
 Planer hrane i treninga ce biti samo na principu: napravi recepte i zapisi vjezbe. Nece imati nikakve veze sa rasporedom, tj. posebne vjezbe i posebni recepti ne mogu se povezivati direktno sa rasporedom.  
   
 vjezbe i ishrana, neki api
+https://opendata.stackexchange.com/questions/6206/fitness-exercise-database-api
 
 externi uredjaji: kamera, mikrofon, otkucaji
 
