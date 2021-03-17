@@ -7,3 +7,5 @@ externi uredjaji: kamera, mikrofon, otkucaji
 
 custom notifikacije, ili ti ga podsjetnici na neke dogadjaje
 sa custom zvukom
+
+postavljanje nekih ciljeva koji se trebaju postici
