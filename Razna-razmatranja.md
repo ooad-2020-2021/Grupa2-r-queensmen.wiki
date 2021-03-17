@@ -7,3 +7,4 @@ Dodati planer za pijenje vode, da salje notifikacije dnevno?
 externi uredjaji: kamera, mikrofon, otkucaji
 
 custom notifikacije, ili ti ga podsjetnici na neke dogadjaje
+sa custom zvukom
