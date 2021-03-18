@@ -10,4 +10,4 @@ sa custom zvukom
 
 postavljanje nekih ciljeva koji se trebaju postici
 
-korisnik moze editovati svoj korisnicki racun
+korisnik moze editovati svoj korisnicki racun, kao i administrator
